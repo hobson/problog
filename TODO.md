@@ -1,1 +1,2 @@
-What of this content should/can be transferred to teacher-content/
+- [ ] sync this repo with teacher-content/ and current proai.org games/apps and nlpia.org slides/content
+- [ ] What of this content should/can be transferred to teacher-content/
